@@ -8,3 +8,5 @@ understand all the sensors
 program the robot a bit
 build a robot with grade 1's
 come up with lessons to teach basic programming
+
+the site for programming http://www.modkit.com/old/vex/editor
